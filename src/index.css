@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+#main-content {
+  flex: 1 0 auto;
+  /* Breathing room before the footer */
+  padding-block-end: var(--gcds-spacing-800);
+}
+
+/* Remove the focus ring on the main region */
+#main-content:focus {
+  outline: none;
+}
+
+/* -- Disclosure -- */
+.disclosure-panel[hidden] {
+  display: none;
+}
+
+.disclosure-heading {
+  flex: 1 1 18rem;
+  font: inherit;
+  margin: 0;
+}
+
+.disclosure-toggle {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  width: max-content;
+}
+
+.disclosure-toggle:hover .disclosure-label {
+  text-decoration: underline;
+}
+
+.disclosure-chevron {
+  color: var(--gcds-color-blue-800);
+  transition: transform 0.15s ease;
+}
+
+.disclosure-toggle[aria-expanded='true'] .disclosure-chevron {
+  transform: rotate(90deg);
+}
+
+/* -- Criteria -- */
+
+.criterion-number {
+  font-variant-numeric: tabular-nums;
+}
+
+.criterion-outcome {
+  --gcds-label-margin: 0;
+  --gcds-select-margin: 0;
+}
+
+.criterion-fields {
+  max-width: 75ch;
+}
+
+/* -- Review / Export -- */
+
+.summary-count {
+  flex: 1 1 8rem;
+}
+
+.report-details {
+  max-width: 75ch;
+}
